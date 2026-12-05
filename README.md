@@ -1,12 +1,26 @@
 # Junbo Niu Academic Homepage
 
-Minimal static academic homepage for Junbo Niu.
+Static personal homepage for Junbo Niu, served by GitHub Pages at
+<https://simonkingcat.github.io/>.
 
-## Files
+## Pages
 
-- `index.html`: homepage
-- `publications.html`: selected publications
-- `styles.css`: shared styles
+| File | What it shows |
+| --- | --- |
+| `index.html` | About: biography, research directions, selected papers |
+| `projects.html` | Research projects, with links to paper code repositories |
+| `publications.html` | Full list of selected publications, by year |
+| `beyond.html` | Beyond the lab: Bilibili live streaming and side projects |
+| `styles.css` | Shared styles for every page |
+
+## How to update
+
+- New paper: add an entry in `publications.html`, and in `index.html` if it should be featured.
+- New research code repository: add a card in `projects.html` that links to it.
+- New hobby or streaming project: add a card in `beyond.html`.
+
+Every page shares the same top navigation; when you add a page, add its link
+to the `topbar-links` block of every page.
 
 ## Local preview
 
