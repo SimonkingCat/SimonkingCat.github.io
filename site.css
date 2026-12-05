@@ -49,3 +49,10 @@ code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size:
 }
 .av { overflow: hidden; }
 .av img { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+.topbar-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.lang-switch { font-size: 13px; font-weight: 700; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; background: var(--card); }
+.lang-switch:hover { text-decoration: none; border-color: var(--accent); color: var(--accent); }
+html[lang="zh-CN"] body { font-family: var(--body-font), "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+html[lang="zh-CN"] h1, html[lang="zh-CN"] h2, html[lang="zh-CN"] h3 { font-family: var(--heading-font), "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+html[lang="zh-CN"] .facts { grid-template-columns: 90px 1fr; }
+html[lang="zh-CN"] .news li { grid-template-columns: 110px 1fr; }
