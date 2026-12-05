@@ -29,3 +29,11 @@ python3 -m http.server 8000
 ```
 
 Then open `http://127.0.0.1:8000/index.html`.
+
+## Skins
+
+Visitors can switch the look of the whole site with the 🎨 menu in the top
+navigation; the choice is remembered in the browser. Skins live in
+`skins.css` (colours and fonts per skin) and `skins.js` (the menu). A link can
+open a specific skin with `?skin=dark` (also `classic`, `clean`, `journal`,
+`forest`). Classic is the default.
