@@ -1,0 +1,42 @@
+/* Site skins. Classic is the default (no data-skin attribute). */
+:root { --chip2: #1c2541; --soft: #f0f2f5; --heading-font: "Newsreader", Georgia, serif; --body-font: "Manrope", sans-serif; --label-font: inherit; }
+body { font-family: var(--body-font); }
+h1, h2, .brand, .project-item h3 { font-family: var(--heading-font); }
+.button.primary { color: var(--bg); }
+.latest-update, .year-nav a:hover { background: var(--soft); }
+.research-card, .card, .hero-card { background: var(--card); }
+
+/* Dark tech */
+html[data-skin="dark"] { --bg:#0b1220; --panel:#111a2e; --card:#111a2e; --ink:#e2e8f0; --muted:#94a3b8; --accent:#22d3ee; --line:#1e293b; --chip2:#334155; --soft:#111a2e;
+  --heading-font: "Inter", system-ui, sans-serif; --body-font: "Inter", system-ui, sans-serif; --label-font: "JetBrains Mono", monospace; }
+html[data-skin="dark"] h1, html[data-skin="dark"] h2 { font-weight: 800; letter-spacing: -0.02em; }
+html[data-skin="dark"] .card.is-corr { box-shadow: 0 0 0 1px #22d3ee33, 0 8px 24px #22d3ee14; }
+html[data-skin="dark"] .chip-corr { color: #0b1220; }
+
+/* Clean minimal */
+html[data-skin="clean"] { --bg:#ffffff; --panel:#ffffff; --card:#ffffff; --ink:#111827; --muted:#6b7280; --accent:#2563eb; --line:#e5e7eb; --chip2:#6b7280; --soft:#f3f6fb;
+  --heading-font: "Inter", system-ui, sans-serif; --body-font: "Inter", system-ui, sans-serif; }
+html[data-skin="clean"] h1, html[data-skin="clean"] h2 { font-weight: 700; letter-spacing: -0.02em; }
+html[data-skin="clean"] .card, html[data-skin="clean"] .research-card, html[data-skin="clean"] .pstats div { border-radius: 16px; box-shadow: 0 1px 2px #0000000a, 0 6px 16px #0000000d; }
+html[data-skin="clean"] .card.is-corr { background: #f5f9ff; border-color: #bfdbfe; }
+html[data-skin="clean"] .doi, html[data-skin="clean"] .button { border-radius: 999px; }
+
+/* Journal classic */
+html[data-skin="journal"] { --bg:#fffdf8; --panel:#fffdf8; --card:#fffdf8; --ink:#111111; --muted:#555555; --accent:#c2410c; --line:#e7e2d6; --chip2:#111111; --soft:#fff6ee;
+  --heading-font: "Source Serif 4", Georgia, serif; --body-font: "Source Serif 4", Georgia, serif; --label-font: "Inter", sans-serif; }
+html[data-skin="journal"] .cards { grid-template-columns: 1fr; gap: 0; }
+html[data-skin="journal"] .card { border: none; border-bottom: 1px solid var(--line); border-left: 4px solid transparent; border-radius: 0; }
+html[data-skin="journal"] .card.is-corr { border-left-color: var(--accent); background: var(--soft); }
+html[data-skin="journal"] .card .t { font-size: 18px; }
+html[data-skin="journal"] .jn { font-style: italic; }
+html[data-skin="journal"] .pstats div { background: transparent; border: none; border-top: 3px solid var(--ink); border-radius: 0; }
+
+/* Forest */
+html[data-skin="forest"] { --bg:#f4f7f2; --panel:#ffffff; --card:#ffffff; --ink:#1f3a2c; --muted:#5b6b60; --accent:#2f7d4f; --line:#d7e2d5; --chip2:#7a5c2e; --soft:#e8f0e4;
+  --heading-font: "Newsreader", Georgia, serif; --body-font: "Manrope", sans-serif; }
+html[data-skin="forest"] .card, html[data-skin="forest"] .research-card { border-radius: 14px; }
+
+/* Skin picker */
+.skin-picker { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--muted); }
+.skin-picker select { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+.jn, .yr, .eyebrow, .chip, .doi, .pstats b { font-family: var(--label-font); }
