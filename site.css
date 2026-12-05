@@ -1,0 +1,50 @@
+:root { --bg:#ffffff; --panel:#ffffff; --card:#ffffff; --ink:#1a1d23; --muted:#5b6270; --accent:#1f5fae; --line:#e3e6eb; --soft:#eef2f8; --chip2:#1c2541;
+  --heading-font:"Newsreader", Georgia, serif; --body-font:"Manrope", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { font-size: 17px; scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body-font); line-height: 1.7; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 12px; top: 12px; background: var(--bg); padding: 6px 10px; z-index: 9; }
+h1, h2, h3 { font-family: var(--heading-font); color: var(--ink); line-height: 1.25; margin: 0; }
+.wrap { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 56px; padding: 48px 32px; }
+.side { position: sticky; top: 32px; align-self: start; }
+.av { width: 132px; height: 132px; border-radius: 50%; background: var(--soft); display: flex; align-items: center; justify-content: center; font-family: var(--heading-font); font-size: 46px; color: var(--accent); font-weight: 700; margin-bottom: 18px; text-decoration: none !important; }
+.name { font-size: 30px; } .name a { color: var(--ink); text-decoration: none; }
+.role { color: var(--muted); font-size: 15px; margin: 6px 0 18px; line-height: 1.5; }
+.links { list-style: none; padding: 0; margin: 0 0 22px; } .links li { margin: 4px 0; font-size: 15px; }
+.nav { border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: 18px; }
+.nav a { display: block; color: var(--ink); font-weight: 700; font-size: 15px; padding: 4px 0; }
+.nav a[aria-current="page"] { color: var(--accent); }
+.main h2 { font-size: 28px; margin: 44px 0 16px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.main > h2:first-child { margin-top: 0; }
+.main h3 { font-family: var(--body-font); font-size: 18px; font-weight: 800; margin: 28px 0 12px; color: var(--muted); }
+.cnt { font-weight: 500; font-size: 15px; }
+.main p { margin: 0 0 14px; }
+.facts { display: grid; grid-template-columns: 100px 1fr; gap: 6px 16px; margin: 18px 0 0; font-size: 16px; }
+.facts dt { font-weight: 800; color: var(--muted); } .facts dd { margin: 0; }
+.news { list-style: none; padding: 0; margin: 0; } .news li { display: grid; grid-template-columns: 90px 1fr; gap: 12px; margin: 0 0 10px; }
+.news b { color: var(--accent); font-size: 15px; }
+.plain { padding-left: 20px; } .plain li { margin-bottom: 8px; }
+.more { font-weight: 700; margin-top: 4px; }
+.jump { font-size: 15px; font-weight: 700; }
+.pub { margin: 0 0 20px; } .pub .t { font-weight: 700; color: var(--ink); }
+.pub .a { color: var(--muted); font-size: 15px; } .pub .a strong { color: var(--ink); }
+.pub .v { font-size: 15px; } .pub .v em { color: var(--ink); }
+.tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 4px; margin-left: 4px; vertical-align: 1px; font-style: normal; }
+.tag-c { background: var(--accent); color: #fff; } .tag-f { background: var(--chip2); color: #fff; }
+html[data-skin="dark"] .tag-c { color: #0b1220; }
+.proj { margin: 0 0 24px; } .proj .m { font-size: 14px; font-weight: 700; color: var(--muted); }
+.proj .t { font-weight: 800; font-size: 18px; margin: 2px 0 4px; } .proj p { margin: 0 0 6px; } .proj .pl { font-weight: 700; font-size: 15px; }
+code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+.foot { margin-top: 64px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+@media (max-width: 860px) {
+  .wrap { grid-template-columns: 1fr; gap: 24px; padding: 28px 20px; }
+  .side { position: static; }
+  .av { width: 88px; height: 88px; font-size: 32px; }
+  .links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .nav { display: flex; flex-wrap: wrap; gap: 4px 16px; } .nav a { display: inline; }
+  .news li, .facts { grid-template-columns: 1fr; gap: 0; }
+}
