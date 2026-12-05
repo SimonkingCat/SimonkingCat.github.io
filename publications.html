@@ -6,7 +6,7 @@
     <title>Junbo Niu · Publications</title>
     <meta
       name="description"
-      content="Selected publications by Junbo Niu, with direct DOI links for published papers."
+      content="Publications by Junbo Niu, grouped by research topic, with corresponding- and first-author papers marked."
     />
     <link rel="canonical" href="https://simonkingcat.github.io/publications.html" />
     <meta property="og:type" content="website" />
@@ -21,338 +21,57 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css?v=20261009" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="page-shell">
-      <nav class="topbar" aria-label="Main navigation">
-        <a href="index.html" class="brand" aria-label="Junbo Niu home">JN<span class="brand-dot">.</span></a>
-        <div class="topbar-links">
-          <a href="index.html">About</a>
-          <a href="projects.html">Research</a>
-          <a href="publications.html" aria-current="page">Publications</a>
-          <a href="beyond.html">Beyond the lab</a>
-          <a href="mailto:junbo.niu@ntu.edu.sg">Contact <span aria-hidden="true">↗</span></a>
-        </div>
-      </nav>
-      <header class="hero compact-hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Publications</p>
-          <h1>Published Papers</h1>
-          <p class="lede">
-            Research in energy materials, machine learning, and surface engineering.
-          </p>
-          <div class="hero-actions">
-            <a href="index.html" class="button primary">Home</a>
-            <a
-              href="https://scholar.google.com/citations?user=FhTkiQkAAAAJ&hl=en"
-              class="button secondary"
-              target="_blank"
-              rel="noreferrer"
-              >Google Scholar</a
-            >
-            <a
-              href="https://www.researchgate.net/profile/Niu-Junbo-2"
-              class="button secondary"
-              target="_blank"
-              rel="noreferrer"
-              >ResearchGate</a
-            >
-          </div>
-        </div>
-      </header>
+  <style>
+.pstats{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0 28px}
+.pstats div{flex:1;min-width:150px;background:#fff;border:1px solid var(--line,#e5e2dc);border-radius:12px;padding:16px 18px}
+.pstats b{display:block;font-size:34px;line-height:1;color:var(--accent,#8f1d2c);font-family:Newsreader,serif}
+.pstats span{font-size:13px;color:#5b6170;line-height:1.4}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.chip-corr{background:#8f1d2c;color:#fff}
+.chip-first{background:#1c2541;color:#fff}
+.jn{font-weight:800;color:#1c2541}
+.yr{color:#8f1d2c;font-weight:700}
+.doi{font-size:13px;font-weight:700;text-decoration:none;border:1px solid #d9d5cf;border-radius:8px;padding:4px 10px;white-space:nowrap}
+.doi:hover{border-color:#1c2541}
+.au{font-size:13px;color:#6b7080;margin-top:4px}
+.compact-title{font-size:30px!important}
 
-      <main id="main">
-        <nav class="year-nav" aria-label="Publication years">
-          <span>Browse by year · <strong>*</strong> corresponding author</span>
-          <a href="#year-2026">2026</a>
-          <a href="#year-2025">2025</a>
-          <a href="#year-2024">2024</a>
-          <a href="#year-2023">2023</a>
-          <a href="#year-2022">2022</a>
-          <a href="#year-2021">2021</a>
-          <a href="#commentary">Commentary</a>
-        </nav>
-        <p class="publication-note">Selected journal articles. Years follow the journal citation; online publication dates may differ.</p>
-        <section class="section year-section" id="year-2026" aria-labelledby="heading-2026">
-          <h2 id="heading-2026">2026</h2>
-          <div class="publication-list">
-            <article class="publication-item">
-              <p class="publication-meta">Advanced Energy Materials · 2026</p>
-              <h3>N-Doped Coral Carbon for Synergistic Iodine Anchoring in High-Capacity and Long-Life Aqueous Zinc-Iodine Batteries</h3>
-              <p class="publication-authors">Zhao, J. Q.; Liang, S. F.; <strong>Niu, J. B.*</strong>; Chen, S. H.; Yan, H. T.; Lv, M. C.; Song, W. X.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.1002/aenm.71862" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-            <article class="publication-item">
-              <p class="publication-meta">Acta Materialia · 2026 (online)</p>
-              <h3>Eliminating electric-field-induced Cu drift in Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> via dislocation pinning for robust thermoelectric refrigeration</h3>
-              <p class="publication-authors">Wu, S. D.; Du, Z. F. Y.; Zhu, Y. K.; Wang, G.; Zhang, L.; Niu, J. T.; Ma, H. R.; Dong, X. Y.; Liu, M.; Zhang, Y. X.; <strong>Niu, J. B.*</strong>; Ge, Z. H.; Sui, J. H.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.actamat.2026.122955" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-            <article class="publication-item" id="bi2te3-2026">
-              <p class="publication-meta">Nature Communications · 2026 · 7 September</p>
-              <h3>
-                Superior flexibility merges high power density in single-crystal
-                Bi<sub>2</sub>Te<sub>3</sub> film thermoelectric generators
-              </h3>
-              <p class="publication-authors">
-                Jitao Niu, Xingyan Dong, Yu-Ke Zhu, <strong>Junbo Niu*</strong>, Ming Liu,
-                Ding Luo, Le Zhang, Zhengfengyi Du, Yuxiang Gong, Muchun Guo,
-                Zhentao Guo, Pengyuan Zhang, Hongrui Ma, Mingdi Lan,
-                Fengkai Guo, Zihang Liu, and Jiehe Sui.
-              </p>
-              <div class="paper-links">
-                <a
-                  href="https://doi.org/10.1038/s41467-026-77574-1"
-                  target="_blank"
-                  rel="noreferrer"
-                  >DOI</a
-                >
-              </div>
-            </article>
-            <article class="publication-item" id="eutectic-2026">
-              <p class="publication-meta">Advanced Functional Materials · 2026</p>
-              <h3><a href="https://doi.org/10.1002/adfm.75378" target="_blank" rel="noreferrer">Low-Concentration Eutectic Electrolyte Enables Four-Electron Zinc-Iodine Batteries</a></h3>
-              <p class="publication-authors">Dongmin Ma, Pingge He, Xinxin Cai, Xueying Zhang, Huiquan Zhang, Jingchen Tao, Zhengchunyu Zhang, <strong>Junbo Niu</strong>, Shenglin Xiong, and Weixing Song.</p>
-              <div class="paper-links">
-                <span class="research-tag">Battery electrolytes</span>
-                <a href="https://doi.org/10.1002/adfm.75378" target="_blank" rel="noreferrer" aria-label="Read Advanced Functional Materials paper">Read paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-            <article class="publication-item" id="zinc-iodine-2026">
-              <p class="publication-meta">Chemical Science · 2026</p>
-              <h3><a href="https://doi.org/10.1039/D6SC00182C" target="_blank" rel="noreferrer">A dual-function molecule enables stable four-electron conversion and Zn deposition for high-capacity aqueous Zn–I<sub>2</sub> batteries</a></h3>
-              <p class="publication-authors">Huiquan Zhang, Xueying Zhang, Dongmin Ma, Xinxin Cai, Mochi Lv, Hongting Yan, <strong>Junbo Niu</strong>, and Weixing Song.</p>
-              <div class="paper-links">
-                <span class="research-tag">Battery interfaces</span>
-                <a href="https://doi.org/10.1039/D6SC00182C" target="_blank" rel="noreferrer" aria-label="Read Chemical Science paper">Read paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-            <article class="publication-item" id="sensing-2026">
-              <p class="publication-meta">Infrared Physics &amp; Technology · 2026</p>
-              <h3><a href="https://doi.org/10.1016/j.infrared.2025.106349" target="_blank" rel="noreferrer">Hybrid convolutional neural network optical fiber vector curvature sensing via spectral pattern recognition</a></h3>
-              <p class="publication-authors">Xiaopeng Han, <strong>Junbo Niu</strong>, and co-authors.</p>
-              <div class="paper-links">
-                <span class="research-tag">Machine learning</span>
-                <a href="https://doi.org/10.1016/j.infrared.2025.106349" target="_blank" rel="noreferrer" aria-label="Read Infrared Physics and Technology paper">Read paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-          </div>
-        </section>
-        <section class="section year-section" id="year-2025" aria-labelledby="heading-2025">
-          <h2 id="heading-2025">2025</h2>
-          <div class="publication-list">
-            <article class="publication-item">
-              <p class="publication-meta">Vacuum · 2025</p>
-              <h3>Study on the properties of Cr/Cr<sub>x</sub>N films prepared by magnetron sputtering and ion implantation alternately</h3>
-              <p class="publication-authors">Wang, F. L.; Wang, S.; Chi, Z. Y.; <strong>Niu, J. B.</strong>; Zhang, X. H.; Huang, J. B.; Ma, X. X.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.vacuum.2024.113874" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-          </div>
-        </section>
-        <section class="section year-section" id="year-2024" aria-labelledby="heading-2024">
-          <h2 id="heading-2024">2024</h2>
-          <div class="publication-list">
-                        <article class="publication-item" id="vein-structures-2024">
-              <p class="publication-meta">Advanced Intelligent Systems · 2024</p>
-              <h3><a href="https://doi.org/10.1002/aisy.202400260" target="_blank" rel="noreferrer">Employing Deep Neural Networks and High-Throughput Computing for the Recognition and Prediction of Vein-Like Structures</a></h3>
-              <p class="publication-authors"><strong>Junbo Niu</strong>, Zhiyu Chi, Feilong Wang, Bin Miao, Jiaxu Guo, ZhiFeng Ding, Yin He, and XinXin Ma.</p>
-              <div class="paper-links">
-                <span class="research-tag">Materials informatics</span>
-                <a href="https://doi.org/10.1002/aisy.202400260" target="_blank" rel="noreferrer" aria-label="Read Advanced Intelligent Systems paper">Read paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </article>
-<article class="publication-item">
-              <p class="publication-meta">Materials · 2024</p>
-              <h3>
-                Leveraging Deep Neural Networks for Estimating Vickers Hardness
-                from Nanoindentation Hardness
-              </h3>
-              <p class="publication-authors">
-                <strong>Junbo Niu</strong>, Bin Miao, Jiaxu Guo, Zhifeng Ding, Yin He, Zhiyu Chi,
-                Feilong Wang, and Xinxin Ma.
-              </p>
-              <div class="paper-links">
-                <a
-                  href="https://doi.org/10.3390/ma17010148"
-                  target="_blank"
-                  rel="noreferrer"
-                  >DOI</a
-                >
-              </div>
-            </article>
-                      <article class="publication-item">
-              <p class="publication-meta">Materials &amp; Design · 2024</p>
-              <h3>Fabrication and mechanical properties of micro/nano-crystalline layers in M50NiL carburized steel</h3>
-              <p class="publication-authors">Ding, Z. F.; Guo, J. X.; <strong>Niu, J. B.</strong>; Zhou, L. N.; Zhang, X. H.; Ma, X. X.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.matdes.2024.112888" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-            <article class="publication-item">
-              <p class="publication-meta">Materials Today Communications · 2024</p>
-              <h3>The effect of efficient high-dose-rate plasma immersion ion implantation on microstructure and properties of 8Cr4Mo4V steel</h3>
-              <p class="publication-authors">Miao, B.; <strong>Niu, J. B.</strong>; Zhang, X. H.; Guo, J. X.; Ding, Z. F.; Ma, X. X.; Wang, L. Q.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.mtcomm.2023.107936" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-                      <article class="publication-item">
-              <p class="publication-meta">Surface and Coatings Technology · 2024</p>
-              <h3>Effect of N plasma immersion ion implantation (N-PIII) on the microstructure and mechanical properties of 8Cr4Mo4V steel</h3>
-              <p class="publication-authors">Guo, J. X.; Ding, Z. F.; Zhou, L. N.; <strong>Niu, J. B.</strong>; Miao, B.; Ma, X. X.; Ma, F.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.surfcoat.2024.131052" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-            <article class="publication-item">
-              <p class="publication-meta">Surface and Coatings Technology · 2024</p>
-              <h3>Phase composition and numerical model of low-pressure pulse carburized layer in 15Cr14Co12Mo5Ni2W steel</h3>
-              <p class="publication-authors">He, Y.; Zeng, X. J.; Li, L. Q.; Li, N.; <strong>Niu, J. B.</strong>; Ma, X. X.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.1016/j.surfcoat.2024.130868" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-            <article class="publication-item">
-              <p class="publication-meta">Processes · 2024</p>
-              <h3>Effect of Dose Rate on Tribological Properties of 8Cr4Mo4V Subjected to Plasma Immersion Ion Implantation</h3>
-              <p class="publication-authors">Miao, B.; <strong>Niu, J. B.</strong>; Guo, J. X.; Ding, Z. F.; Zhang, X. H.; Ma, X. X.; Wang, L. Q.</p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.3390/pr12010190" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-          </div>
-        </section>
-        <section class="section year-section" id="year-2023" aria-labelledby="heading-2023">
-          <h2 id="heading-2023">2023</h2>
-          <div class="publication-list">
-            <article class="publication-item">
-              <p class="publication-meta">Applied Surface Science · 2023</p>
-              <h3>
-                Effect of nitriding on the transformation of alloy carbides
-                (VC and Mo2C) in 8Cr4Mo4V steel
-              </h3>
-              <p class="publication-authors">
-                <strong>J. B. Niu</strong>, Muhammad Waqas Qureshi, Z. F. Ding, X. X. Ma, and Y. He.
-              </p>
-              <div class="paper-links">
-                <a
-                  href="https://doi.org/10.1016/j.apsusc.2022.155561"
-                  target="_blank"
-                  rel="noreferrer"
-                  >DOI</a
-                >
-              </div>
-            </article>
-          </div>
-        </section>
-        <section class="section year-section" id="year-2022" aria-labelledby="heading-2022">
-          <h2 id="heading-2022">2022</h2>
-          <div class="publication-list">
-            <article class="publication-item">
-              <p class="publication-meta">Materialia · 2022</p>
-              <h3>
-                Characterization of Vein-Like Structures Formed in Nitrided
-                Layers during Plasma Nitriding of 8Cr4Mo4V Steel
-              </h3>
-              <p class="publication-authors">
-                <strong>Niu, J. B.</strong>; Zhang, X. H.; Ma, X. X.; Liu, Y.; Wang, L. Q.; Wu,
-                T. B.
-              </p>
-              <div class="paper-links">
-                <a
-                  href="https://doi.org/10.1016/j.mtla.2022.101378"
-                  target="_blank"
-                  rel="noreferrer"
-                  >DOI</a
-                >
-              </div>
-            </article>
-          </div>
-        </section>
-        <section class="section year-section" id="year-2021" aria-labelledby="heading-2021">
-          <h2 id="heading-2021">2021</h2>
-          <div class="publication-list">
-            <article class="publication-item">
-              <p class="publication-meta">Materials · 2021</p>
-              <h3>Fabrication and Mechanical Properties of Cr<sub>2</sub>AlC MAX Phase Coatings on TiB<sub>w</sub>/Ti6Al4V Composite Prepared by HiPIMS</h3>
-              <p class="publication-authors">Qureshi, M. W.; Ma, X. X.; Tang, G. Z.; Miao, B.; <strong>Niu, J. B.</strong></p>
-              <div class="paper-links">
-                <a href="https://doi.org/10.3390/ma14040826" target="_blank" rel="noreferrer">DOI</a>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="section">
-          <p class="section-tag" id="commentary">Journal Commentary</p>
-          <h2>Research Highlight</h2>
-          <div class="publication-list">
-            <article class="publication-item">
-              <p class="publication-meta">Nature Reviews Materials · 2026 · 16 September</p>
-              <h3>
-                Reconciling flexibility and power generation in
-                Bi<sub>2</sub>Te<sub>3</sub>
-              </h3>
-              <p class="publication-authors">Giulia Pacchioni.</p>
-              <p class="publication-authors">
-                An independent Research Highlight on our Nature Communications
-                paper, written by Giulia Pacchioni.
-              </p>
-              <div class="paper-links">
-                <a
-                  href="https://doi.org/10.1038/s41578-026-00966-8"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Read Highlight</a
-                >
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section class="section contact-panel">
-          <p class="section-tag">Profiles</p>
-          <h2>Contact and affiliation</h2>
-          <p>
-            Research Fellow, School of Materials Science and Engineering,
-            Nanyang Technological University, Block N4.1-B3, 50 Nanyang Avenue, Singapore 639798.
-          </p>
-          <div class="contact-links">
-            <a href="mailto:junbo.niu@ntu.edu.sg">junbo.niu@ntu.edu.sg</a>
-            <a
-              href="https://scholar.google.com/citations?user=FhTkiQkAAAAJ&hl=en"
-              target="_blank"
-              rel="noreferrer"
-              >Google Scholar</a
-            >
-            <a
-              href="https://www.researchgate.net/profile/Niu-Junbo-2"
-              target="_blank"
-              rel="noreferrer"
-              >ResearchGate</a
-            >
-          </div>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <p>Junbo Niu</p>
-        <p>
-          Selected publications with DOI links.
-        </p>
-      </footer>
-    </div>
-    <script
-      data-goatcounter="https://simonniu.goatcounter.com/count"
-      async
-      src="//gc.zgo.at/count.js"
-    ></script>
-  </body>
-</html>
+.topic{margin:34px 0 8px;display:flex;align-items:baseline;gap:12px;border-bottom:2px solid #1c2541;padding-bottom:8px}
+.topic h2{font-size:22px!important;margin:0}.topic span{color:#6b7080;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;margin-top:14px}
+.card{background:#fff;border:1px solid #e5e2dc;border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.card.is-corr{border:2px solid #8f1d2c}
+.card .top{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:14px}
+.card .t{font-size:15.5px;font-weight:600;color:#1c2541;line-height:1.4}
+.card .bot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px}
+</style>
+  </head>><body><div class="page-shell">
+<nav class="topbar" aria-label="Main navigation"><a href="index.html" class="brand">JN<span class="brand-dot">.</span></a><div class="topbar-links">
+<a href="index.html">About</a><a href="projects.html">Research</a><a href="publications.html" aria-current="page">Publications</a><a href="beyond.html">Beyond the lab</a><a href="mailto:junbo.niu@ntu.edu.sg">Contact <span aria-hidden="true">↗</span></a></div></nav>
+<header class="hero compact-hero" style="padding-bottom:8px"><div class="hero-copy"><p class="eyebrow">Publications · 论文</p><h1 class="compact-title">Publications</h1>
+<p class="lede" style="font-size:17px">Energy materials, thermoelectrics, surface engineering and AI for materials. Full profiles on
+<a href="https://scholar.google.com/citations?user=FhTkiQkAAAAJ&hl=en" target="_blank" rel="noreferrer">Google Scholar</a> and
+<a href="https://www.researchgate.net/profile/Niu-Junbo-2" target="_blank" rel="noreferrer">ResearchGate</a>.</p></div></header><main id="main"><div class="pstats">
+  <div><b>17</b><span>journal papers<br>期刊论文</span></div>
+  <div><b>3</b><span>as corresponding author<br>通讯作者</span></div>
+  <div><b>4</b><span>as first author<br>第一作者</span></div>
+</div><div class="topic"><h2>Thermoelectrics</h2><span>热电材料 · 2 papers</span></div><div class="cards"><article class="card is-corr"><div class="top"><span class="jn">Acta Materialia</span><span class="yr">2026</span></div>
+<div class="t">Eliminating electric-field-induced Cu drift in Bi<sub>2</sub>Te<sub>2.7</sub>Se<sub>0.3</sub> via dislocation pinning for robust thermoelectric refrigeration</div><div class="bot"><span><span class="chip chip-corr">Corresponding author · 通讯作者</span></span><a class="doi" href="https://doi.org/10.1016/j.actamat.2026.122955" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card is-corr"><div class="top"><span class="jn">Nature Communications</span><span class="yr">2026</span></div>
+<div class="t">Superior flexibility merges high power density in single-crystal Bi<sub>2</sub>Te<sub>3</sub> film thermoelectric generators</div><div class="bot"><span><span class="chip chip-corr">Corresponding author · 通讯作者</span></span><a class="doi" href="https://doi.org/10.1038/s41467-026-77574-1" target="_blank" rel="noreferrer">DOI ↗</a></div></article></div><div class="topic"><h2>Batteries</h2><span>电池材料 · 3 papers</span></div><div class="cards"><article class="card is-corr"><div class="top"><span class="jn">Advanced Energy Materials</span><span class="yr">2026</span></div>
+<div class="t">N-Doped Coral Carbon for Synergistic Iodine Anchoring in High-Capacity and Long-Life Aqueous Zinc-Iodine Batteries</div><div class="bot"><span><span class="chip chip-corr">Corresponding author · 通讯作者</span></span><a class="doi" href="https://doi.org/10.1002/aenm.71862" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Advanced Functional Materials</span><span class="yr">2026</span></div>
+<div class="t">Low-Concentration Eutectic Electrolyte Enables Four-Electron Zinc-Iodine Batteries</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1002/adfm.75378" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Chemical Science</span><span class="yr">2026</span></div>
+<div class="t">A dual-function molecule enables stable four-electron conversion and Zn deposition for high-capacity aqueous Zn–I<sub>2</sub> batteries</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1039/D6SC00182C" target="_blank" rel="noreferrer">DOI ↗</a></div></article></div><div class="topic"><h2>AI & machine learning</h2><span>人工智能 / 机器学习 · 3 papers</span></div><div class="cards"><article class="card "><div class="top"><span class="jn">Infrared Physics &amp; Technology</span><span class="yr">2026</span></div>
+<div class="t">Hybrid convolutional neural network optical fiber vector curvature sensing via spectral pattern recognition</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1016/j.infrared.2025.106349" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Advanced Intelligent Systems</span><span class="yr">2024</span></div>
+<div class="t">Employing Deep Neural Networks and High-Throughput Computing for the Recognition and Prediction of Vein-Like Structures</div><div class="bot"><span><span class="chip chip-first">First author · 第一作者</span></span><a class="doi" href="https://doi.org/10.1002/aisy.202400260" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Materials</span><span class="yr">2024</span></div>
+<div class="t">Leveraging Deep Neural Networks for Estimating Vickers Hardness from Nanoindentation Hardness</div><div class="bot"><span><span class="chip chip-first">First author · 第一作者</span></span><a class="doi" href="https://doi.org/10.3390/ma17010148" target="_blank" rel="noreferrer">DOI ↗</a></div></article></div><div class="topic"><h2>Surface engineering & coatings</h2><span>表面工程与涂层 · 9 papers</span></div><div class="cards"><article class="card "><div class="top"><span class="jn">Vacuum</span><span class="yr">2025</span></div>
+<div class="t">Study on the properties of Cr/Cr<sub>x</sub>N films prepared by magnetron sputtering and ion implantation alternately</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1016/j.vacuum.2024.113874" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Materials &amp; Design</span><span class="yr">2024</span></div>
+<div class="t">Fabrication and mechanical properties of micro/nano-crystalline layers in M50NiL carburized steel</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1016/j.matdes.2024.112888" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Materials Today Communications</span><span class="yr">2024</span></div>
+<div class="t">The effect of efficient high-dose-rate plasma immersion ion implantation on microstructure and properties of 8Cr4Mo4V steel</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1016/j.mtcomm.2023.107936" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Surface and Coatings Technology</span><span class="yr">2024</span></div>
+<div class="t">Effect of N plasma immersion ion implantation (N-PIII) on the microstructure and mechanical properties of 8Cr4Mo4V steel</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1016/j.surfcoat.2024.131052" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Surface and Coatings Technology</span><span class="yr">2024</span></div>
+<div class="t">Phase composition and numerical model of low-pressure pulse carburized layer in 15Cr14Co12Mo5Ni2W steel</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.1016/j.surfcoat.2024.130868" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Processes</span><span class="yr">2024</span></div>
+<div class="t">Effect of Dose Rate on Tribological Properties of 8Cr4Mo4V Subjected to Plasma Immersion Ion Implantation</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.3390/pr12010190" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Applied Surface Science</span><span class="yr">2023</span></div>
+<div class="t">Effect of nitriding on the transformation of alloy carbides (VC and Mo2C) in 8Cr4Mo4V steel</div><div class="bot"><span><span class="chip chip-first">First author · 第一作者</span></span><a class="doi" href="https://doi.org/10.1016/j.apsusc.2022.155561" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Materialia</span><span class="yr">2022</span></div>
+<div class="t">Characterization of Vein-Like Structures Formed in Nitrided Layers during Plasma Nitriding of 8Cr4Mo4V Steel</div><div class="bot"><span><span class="chip chip-first">First author · 第一作者</span></span><a class="doi" href="https://doi.org/10.1016/j.mtla.2022.101378" target="_blank" rel="noreferrer">DOI ↗</a></div></article><article class="card "><div class="top"><span class="jn">Materials</span><span class="yr">2021</span></div>
+<div class="t">Fabrication and Mechanical Properties of Cr<sub>2</sub>AlC MAX Phase Coatings on TiB<sub>w</sub>/Ti6Al4V Composite Prepared by HiPIMS</div><div class="bot"><span></span><a class="doi" href="https://doi.org/10.3390/ma14040826" target="_blank" rel="noreferrer">DOI ↗</a></div></article></div><p class="au" style="margin:28px 0">Research highlight: G. Pacchioni, <em>Nature Reviews Materials</em> 2026, “Reconciling flexibility and power generation in Bi<sub>2</sub>Te<sub>3</sub>”, on our Nature Communications paper · <a href="https://doi.org/10.1038/s41578-026-00966-8" target="_blank" rel="noreferrer">read</a></p>
+</main><footer class="site-footer"><p>Junbo Niu</p><p>Research in materials science, battery materials, and AI-driven discovery.</p></footer></div>
+<script data-goatcounter="https://simonniu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
