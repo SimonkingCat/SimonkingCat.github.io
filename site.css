@@ -35,7 +35,6 @@ h1, h2, h3 { font-family: var(--heading-font); color: var(--ink); line-height: 1
 .pub .v { font-size: 15px; } .pub .v em { color: var(--ink); }
 .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 4px; margin-left: 4px; vertical-align: 1px; font-style: normal; }
 .tag-c { background: var(--accent); color: #fff; } .tag-f { background: var(--chip2); color: #fff; }
-html[data-skin="dark"] .tag-c { color: #0b1220; }
 .proj { margin: 0 0 24px; } .proj .m { font-size: 14px; font-weight: 700; color: var(--muted); }
 .proj .t { font-weight: 800; font-size: 18px; margin: 2px 0 4px; } .proj p { margin: 0 0 6px; } .proj .pl { font-weight: 700; font-size: 15px; }
 code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: .9em; }

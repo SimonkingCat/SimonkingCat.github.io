@@ -7,20 +7,22 @@ Static personal homepage for Junbo Niu, served by GitHub Pages at
 
 | File | What it shows |
 | --- | --- |
-| `index.html` | About: biography, research directions, selected papers |
-| `projects.html` | Research projects, with links to paper code repositories |
-| `publications.html` | Full list of selected publications, by year |
+| `index.html` | About: biography, news, selected papers, research directions |
+| `projects.html` | Research & code: projects, with links to paper code repositories |
+| `publications.html` | All journal papers, grouped by topic |
 | `beyond.html` | Beyond the lab: Bilibili live streaming and side projects |
 | `site.css` | Shared layout for every page (left sidebar + reading column) |
+| `404.html` | Shown for missing pages |
+| `robots.txt`, `sitemap.xml` | Help search engines find the pages |
 
 ## How to update
 
-- New paper: add an entry in `publications.html`, and in `index.html` if it should be featured.
-- New research code repository: add a card in `projects.html` that links to it.
-- New hobby or streaming project: add a card in `beyond.html`.
+- New paper: copy a `<div class="pub">` entry in `publications.html` into the right topic, and add it to `index.html` under Selected publications if it should be featured. Mark your role with `<span class="tag tag-c">Corresponding author</span>` or `<span class="tag tag-f">First author</span>`.
+- New research code repository: copy a `<div class="proj">` entry in `projects.html`.
+- New hobby or streaming project: copy a `<div class="proj">` entry in `beyond.html`.
 
-Every page shares the same top navigation; when you add a page, add its link
-to the `topbar-links` block of every page.
+Every page shares the same left sidebar; when you add a page, add its link to
+the `<nav class="nav">` block of every page and to `sitemap.xml`.
 
 ## Local preview
 
@@ -32,7 +34,7 @@ Then open `http://127.0.0.1:8000/index.html`.
 
 ## Skins
 
-Visitors can switch the look of the whole site with the 🎨 menu in the top
+Visitors can switch the look of the whole site with the 🎨 menu in the left
 sidebar; the choice is remembered in the browser. Skins live in
 `skins.css` (colours and fonts per skin) and `skins.js` (the menu). A link can
 open a specific skin with `?skin=dark` (also `classic`, `clean`, `journal`,
