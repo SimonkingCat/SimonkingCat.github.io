@@ -12,6 +12,7 @@ Static personal homepage for Junbo Niu, served by GitHub Pages at
 | `publications.html` | All journal papers, grouped by topic |
 | `beyond.html` | Beyond the lab: Bilibili live streaming and side projects |
 | `site.css` | Shared layout for every page (left sidebar + reading column) |
+| `zh/` | Chinese versions of the four pages (same file names) |
 | `404.html` | Shown for missing pages |
 | `robots.txt`, `sitemap.xml` | Help search engines find the pages |
 
@@ -39,3 +40,10 @@ sidebar; the choice is remembered in the browser. Skins live in
 `skins.css` (colours and fonts per skin) and `skins.js` (the menu). A link can
 open a specific skin with `?skin=dark` (also `classic`, `clean`, `journal`,
 `forest`). Classic is the default.
+
+## Languages
+
+Every page has an English version (root) and a Chinese version in `zh/`. The
+🌐 button in the sidebar switches between them and the choice is remembered
+in the browser; `?lang=en` or `?lang=zh` in a link forces one. When you edit a
+page, update both versions. Paper titles stay in English on both.
