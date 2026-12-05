@@ -11,7 +11,7 @@ Static personal homepage for Junbo Niu, served by GitHub Pages at
 | `projects.html` | Research projects, with links to paper code repositories |
 | `publications.html` | Full list of selected publications, by year |
 | `beyond.html` | Beyond the lab: Bilibili live streaming and side projects |
-| `styles.css` | Shared styles for every page |
+| `site.css` | Shared layout for every page (left sidebar + reading column) |
 
 ## How to update
 
@@ -33,7 +33,7 @@ Then open `http://127.0.0.1:8000/index.html`.
 ## Skins
 
 Visitors can switch the look of the whole site with the 🎨 menu in the top
-navigation; the choice is remembered in the browser. Skins live in
+sidebar; the choice is remembered in the browser. Skins live in
 `skins.css` (colours and fonts per skin) and `skins.js` (the menu). A link can
 open a specific skin with `?skin=dark` (also `classic`, `clean`, `journal`,
 `forest`). Classic is the default.
