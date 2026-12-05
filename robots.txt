@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://simonkingcat.github.io/sitemap.xml
